@@ -80,6 +80,7 @@ Running the agent itself needs Ollama and `gpt-oss:20b`; see [`README_KERALA.md`
 ## Credits and licence
 
 - Built on [GISclaw](https://github.com/geumjin99/GISclaw), AGPL-3.0-or-later. GISclaw's original README is kept as [`README_GISCLAW.md`](README_GISCLAW.md).
+- **Changes to GISclaw:** modified by Joshua Herbert Japheth between 14 and 18 November 2026. Changed files: `src/agent/geo_ops.py`, `src/agent/llm_engine.py`, `src/agent/react_agent.py`, `README.md` and `.gitignore`. Added: `kerala/`, `data/kerala/`, `results/`, the Kerala tests in `tests/` and the project notes. The full list is `git diff 679e9f4 HEAD`.
 - This project stays **AGPL-3.0-or-later**; see [`LICENSE`](LICENSE). New source files carry SPDX headers. The AGPL covers the code only. The data files keep their own licences; see [`DATA_LICENSES.md`](DATA_LICENSES.md).
 - Implemented with AI coding agents (Codex, Claude Code) under my direction; design decisions, validation and fixes are logged in PROGRESS.md.
 
